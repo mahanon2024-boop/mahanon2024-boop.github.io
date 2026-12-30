@@ -3,53 +3,103 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Azizul Hakim - Biotechnical Systems Student at LETI University & Full-Stack Web, AI & Biomedical Software Developer.">
+  <title>Azizul Hakim · Biomedical Systems & Full-Stack Software Developer</title>
+  <meta name="description" content="Official portfolio of Azizul Hakim — Biotechnical Systems & Technologies student at Saint Petersburg Electrotechnical University 'LETI' and creator of AHZ US UniVerse, Hakim BioLabs OptiPulse AI & Global Remote Job Portal.">
+  <meta name="keywords" content="Azizul Hakim, Azizul Hakim LETI, Biotechnical Systems, Hakim BioLabs, AHZ US UniVerse, Biomedical Software Developer, St Petersburg">
   <meta name="author" content="Azizul Hakim">
-  <title>Azizul Hakim · Biomedical & Software Developer Portfolio</title>
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph (Social Media & Google Preview Card) -->
+  <meta property="og:title" content="Azizul Hakim · Biomedical & Software Developer">
+  <meta property="og:description" content="Explore 7+ live AI, Biomedical DSP, and Web Applications built by Azizul Hakim (LETI University, St. Petersburg).">
+  <meta property="og:image" content="https://github.io">
+  <meta property="og:type" content="website">
+
+  <!-- Google Knowledge Graph / Person Schema (Search-এ নাম ও ছবি আনার মূল কোড) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Azizul Hakim",
+    "alternateName": "Azizul Hakim LETI",
+    "image": "https://github.io",
+    "jobTitle": "Biomedical Systems Researcher & Full-Stack Software Developer",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Saint Petersburg Electrotechnical University 'LETI'"
+    },
+    "knowsAbout": ["Biomedical Engineering", "Biotechnical Systems", "Python", "JavaScript", "Artificial Intelligence", "Optical rPPG", "Web Development"],
+    "url": "https://github.io",
+    "sameAs": [
+      "https://github.com",
+      "https://gumroad.com"
+    ]
+  }
+  </script>
+
   <style>
     :root {
-      --bg: #060a13;
-      --surface: #0f172a;
-      --surface-2: #1e293b;
+      --bg: #050811;
+      --surface: #0d1424;
+      --surface-2: #162036;
       --primary: #3b82f6;
       --accent: #8b5cf6;
-      --green: #10b981;
+      --gold: #f59e0b;
       --text: #f8fafc;
       --muted: #94a3b8;
       --border: rgba(255,255,255,0.1);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
-    body { background: var(--bg); color: var(--text); line-height: 1.6; }
+    body { background: var(--bg); color: var(--text); line-height: 1.65; }
     .container { max-width: 1140px; margin: 0 auto; padding: 24px 20px; }
 
+    /* Top Nav */
     .topbar {
-      position: sticky; top: 0; z-index: 50; background: rgba(6,10,19,0.88); backdrop-filter: blur(12px);
+      position: sticky; top: 0; z-index: 50; background: rgba(5,8,17,0.88); backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border); padding: 14px 20px;
     }
     .topbar-inner { max-width: 1140px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
-    .logo { font-weight: 800; font-size: 18px; color: #fff; text-decoration: none; }
+    .logo { font-weight: 800; font-size: 19px; color: #fff; text-decoration: none; letter-spacing: -0.3px; }
     .logo span { color: #60a5fa; }
-    .nav-links { display: flex; gap: 16px; flex-wrap: wrap; }
-    .nav-links a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600; }
+    .nav-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600; transition: 0.2s; }
     .nav-links a:hover { color: #fff; }
 
+    /* Executive Hero with Photo */
     .hero {
-      padding: 64px 20px 54px; text-align: center;
-      background: radial-gradient(circle at top, rgba(59,130,246,0.22), transparent 65%);
+      padding: 64px 20px 56px;
+      background: radial-gradient(circle at 20% 20%, rgba(59,130,246,0.2), transparent 55%),
+                  radial-gradient(circle at 80% 80%, rgba(139,92,246,0.2), transparent 55%);
       border-bottom: 1px solid var(--border);
     }
-    .status-pill {
-      display: inline-block; padding: 6px 15px; border-radius: 99px; font-size: 13px; font-weight: 600;
-      background: rgba(16,185,129,0.14); color: #34d399; border: 1px solid rgba(16,185,129,0.35); margin-bottom: 16px;
+    .hero-grid {
+      max-width: 1140px; margin: 0 auto; display: flex; align-items: center; gap: 44px; flex-wrap: wrap; justify-content: center;
     }
-    .hero h1 { font-size: clamp(32px, 5vw, 52px); font-weight: 800; letter-spacing: -0.5px; }
-    .hero h1 span { background: linear-gradient(135deg, #60a5fa, #c084fc); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-    .uni-line { color: #cbd5e1; font-size: 15.5px; font-weight: 600; margin-top: 10px; }
-    .hero-desc { max-width: 720px; margin: 14px auto 28px; color: var(--muted); font-size: 16px; }
-    .btn-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .avatar-wrap {
+      position: relative; width: 195px; height: 195px; border-radius: 50%; padding: 5px;
+      background: linear-gradient(135deg, #3b82f6, #8b5cf6, #10b981);
+      box-shadow: 0 20px 50px rgba(59,130,246,0.3); flex-shrink: 0;
+    }
+    .avatar-wrap img {
+      width: 100%; height: 100%; object-fit: cover; border-radius: 50%; background: #0f172a; display: block;
+    }
+    .verified-badge {
+      position: absolute; bottom: 8px; right: 8px; background: #10b981; color: #fff;
+      font-size: 12px; font-weight: 800; padding: 4px 10px; border-radius: 99px; border: 3px solid var(--bg);
+    }
+    .hero-info { flex: 1; min-width: 300px; }
+    .status-pill {
+      display: inline-block; padding: 5px 14px; border-radius: 99px; font-size: 12.5px; font-weight: 700;
+      background: rgba(59,130,246,0.16); color: #60a5fa; border: 1px solid rgba(59,130,246,0.35); margin-bottom: 12px;
+    }
+    .hero-info h1 { font-size: clamp(34px, 5vw, 54px); font-weight: 800; line-height: 1.15; letter-spacing: -0.6px; }
+    .hero-info h1 span { background: linear-gradient(135deg, #60a5fa, #c084fc); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .uni-line { color: #e2e8f0; font-size: 15.5px; font-weight: 600; margin-top: 10px; }
+    .hero-desc { color: var(--muted); font-size: 15.5px; margin: 12px 0 24px; max-width: 680px; }
+    .btn-row { display: flex; gap: 12px; flex-wrap: wrap; }
 
     .btn {
-      padding: 11px 20px; border-radius: 10px; font-weight: 600; font-size: 14.5px;
+      padding: 11px 20px; border-radius: 10px; font-weight: 600; font-size: 14px;
       text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: 0.2s; border: 0; cursor: pointer;
     }
     .btn-primary { background: linear-gradient(135deg, var(--primary), var(--accent)); color: #fff; }
@@ -57,14 +107,27 @@
     .btn-sec { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
     .btn-sec:hover { border-color: var(--primary); }
 
-    .sec-head { margin: 46px 0 22px; }
+    /* Stats Strip */
+    .stats-strip {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px;
+      margin-top: -28px; position: relative; z-index: 10;
+    }
+    .stat-box {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px; text-align: center;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+    }
+    .stat-box strong { display: block; font-size: 26px; font-weight: 800; color: #60a5fa; }
+    .stat-box span { font-size: 13px; color: var(--muted); }
+
+    /* Sections & Cards */
+    .sec-head { margin: 50px 0 22px; }
     .sec-head h2 { font-size: 26px; font-weight: 800; }
     .sec-head p { color: var(--muted); font-size: 15px; margin-top: 4px; }
 
     .filter-bar { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 22px; }
     .f-btn {
       background: var(--surface); color: var(--muted); border: 1px solid var(--border);
-      padding: 7px 14px; border-radius: 99px; font-size: 13px; font-weight: 600; cursor: pointer;
+      padding: 7px 15px; border-radius: 99px; font-size: 13px; font-weight: 600; cursor: pointer;
     }
     .f-btn.active, .f-btn:hover { background: var(--primary); color: #fff; border-color: var(--primary); }
 
@@ -73,7 +136,7 @@
       background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 22px;
       display: flex; flex-direction: column; justify-content: space-between; transition: 0.2s;
     }
-    .card:hover { border-color: rgba(96,165,250,0.45); transform: translateY(-3px); }
+    .card:hover { border-color: rgba(96,165,250,0.5); transform: translateY(-3px); }
     .cat-tag { font-size: 11.5px; font-weight: 700; color: #60a5fa; text-transform: uppercase; letter-spacing: 0.5px; }
     .card h3 { font-size: 19px; margin: 6px 0 10px; }
     .card p { color: var(--muted); font-size: 14px; margin-bottom: 16px; }
@@ -86,12 +149,12 @@
       background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 24px;
       display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px;
     }
-    .edu-item h4 { color: #60a5fa; font-size: 14px; text-transform: uppercase; margin-bottom: 6px; }
-    .edu-item p { font-size: 14.5px; color: #e2e8f0; }
+    .edu-item h4 { color: #60a5fa; font-size: 13px; text-transform: uppercase; margin-bottom: 6px; letter-spacing: 0.5px; }
+    .edu-item p { font-size: 15px; color: #f8fafc; font-weight: 600; }
     .edu-item span { font-size: 13px; color: var(--muted); display: block; margin-top: 4px; }
 
     .hire-box {
-      margin: 50px 0 20px; padding: 36px 24px; border-radius: 18px; text-align: center;
+      margin: 54px 0 20px; padding: 38px 24px; border-radius: 18px; text-align: center;
       background: linear-gradient(135deg, rgba(59,130,246,0.16), rgba(139,92,246,0.16));
       border: 1px solid rgba(139,92,246,0.35);
     }
@@ -104,9 +167,9 @@
 
   <nav class="topbar">
     <div class="topbar-inner">
-      <a href="#" class="logo">Azizul<span>Hakim</span>.dev</a>
+      <a href="#" class="logo">Azizul<span>Hakim</span></a>
       <div class="nav-links">
-        <a href="#projects">Projects (7)</a>
+        <a href="#projects">Live Apps (7)</a>
         <a href="#education">Education (LETI)</a>
         <a href="#services">Services</a>
         <a href="#contact">Hire / Contact</a>
@@ -115,25 +178,39 @@
   </nav>
 
   <header class="hero">
-    <div class="status-pill">● Open for Freelance Web Apps, Biomedical Tools & Custom Portals</div>
-    <h1>Hi, I'm <span>Azizul Hakim</span></h1>
-    <p class="uni-line">🎓 Biotechnical Systems & Technologies · Saint Petersburg Electrotechnical University "LETI" (СПбГЭТУ «ЛЭТИ»)</p>
-    <p class="hero-desc">
-      Biomedical Engineering researcher & Full-Stack Software Developer building real-time web applications, AI assistants, optical rPPG vital scanners, and global automated portals.
-    </p>
-    <div class="btn-row">
-      <a href="#projects" class="btn btn-primary">🚀 Explore My 7 Live Apps</a>
-      <a href="https://gumroad.com" target="_blank" rel="noopener" class="btn btn-sec">💎 Source Code Store</a>
-      <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-sec">💻 GitHub Profile</a>
+    <div class="hero-grid">
+      <div class="avatar-wrap">
+        <img src="profile.jpg" alt="Azizul Hakim - Biomedical & Software Developer" onerror="this.src='https://ui-avatars.com'">
+        <span class="verified-badge">✓ Verified</span>
+      </div>
+      <div class="hero-info">
+        <div class="status-pill">● Biomedical Systems Researcher & Full-Stack Developer</div>
+        <h1>Azizul <span>Hakim</span></h1>
+        <p class="uni-line">🎓 Biotechnical Systems & Technologies · Saint Petersburg Electrotechnical University "LETI" (СПбГЭТУ «ЛЭТИ»)</p>
+        <p class="hero-desc">
+          Building open-source AI health scanners, biomedical signal processors, global automated job trackers, and international university admission super-apps used worldwide.
+        </p>
+        <div class="btn-row">
+          <a href="#projects" class="btn btn-primary">🚀 Explore 7 Live Projects</a>
+          <a href="https://gumroad.com" target="_blank" rel="noopener" class="btn btn-sec">💎 Source Code Store</a>
+          <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-sec">💻 GitHub Profile</a>
+        </div>
+      </div>
     </div>
   </header>
 
   <main class="container">
+    <div class="stats-strip">
+      <div class="stat-box"><strong>7+</strong><span>Live Software & Web Apps</span></div>
+      <div class="stat-box"><strong>6,000+</strong><span>US Universities Indexed</span></div>
+      <div class="stat-box"><strong>1,100+</strong><span>Daily Automated Jobs</span></div>
+      <div class="stat-box"><strong>LETI</strong><span>St. Petersburg, Russia</span></div>
+    </div>
 
     <section id="projects">
       <div class="sec-head">
         <h2>🚀 Featured Live Software & Web Applications</h2>
-        <p>All projects are live, interactive, and built from scratch using Python, JavaScript, AI & modern Web APIs.</p>
+        <p>Production-ready software built from scratch using Python, JavaScript, AI & modern Web APIs.</p>
       </div>
 
       <div class="filter-bar">
@@ -147,8 +224,8 @@
 
     <section id="education">
       <div class="sec-head">
-        <h2>🎓 Academic Background & Expertise</h2>
-        <p>Combining Biomedical Engineering principles with modern AI and Web Software Development.</p>
+        <h2>🎓 Academic Background & Technical Stack</h2>
+        <p>Bridging Biomedical Engineering with Artificial Intelligence and Full-Stack Web Architecture.</p>
       </div>
 
       <div class="edu-card">
@@ -160,12 +237,12 @@
         <div class="edu-item">
           <h4>Faculty & Department</h4>
           <p>Faculty of Information and Biomedical Systems (FIBS)</p>
-          <span>Department of Biotechnical Systems (BTS) · Program: Biotechnical Systems and Technologies</span>
+          <span>Department of Biotechnical Systems (BTS) · Biotechnical Systems and Technologies</span>
         </div>
         <div class="edu-item">
-          <h4>Core Technical Stack</h4>
+          <h4>Core Technologies</h4>
           <p>Python, HTML5, CSS3, JavaScript (ES6+), PWA, Firebase</p>
-          <span>Streamlit, REST APIs, Digital Signal Processing (DSP), Optical rPPG, GitHub Actions Automation</span>
+          <span>Streamlit, REST APIs, Digital Signal Processing (ECG/EEG/PPG), Optical rPPG, GitHub Actions</span>
         </div>
       </div>
     </section>
@@ -173,14 +250,14 @@
     <section id="services">
       <div class="sec-head">
         <h2>💼 Freelance & Custom Development Services</h2>
-        <p>Want a similar custom web portal, automated tracker, or PWA built for your business or agency?</p>
+        <p>Need a custom web platform, automated job board, or PWA built for your business or agency?</p>
       </div>
 
       <div class="grid">
         <div class="card">
           <div>
-            <span class="cat-tag">Web Development</span>
-            <h3>🏛️ Custom Directory & Live API Portals</h3>
+            <span class="cat-tag">Web Portals</span>
+            <h3>🏛️ Custom Directory & Live API Apps</h3>
             <p>University admission portals, automated remote job boards, and searchable databases powered by live APIs.</p>
           </div>
         </div>
@@ -194,34 +271,33 @@
         <div class="card">
           <div>
             <span class="cat-tag">Python & Bio-Tech</span>
-            <h3>🫀 Biomedical & Data Analysis Apps</h3>
-            <p>Interactive Streamlit dashboards, signal visualization (ECG/EEG/PPG), and automated web scrapers.</p>
+            <h3>🫀 Biomedical & Data Analysis Tools</h3>
+            <p>Interactive Streamlit dashboards, physiological signal visualization, and automated web scrapers.</p>
           </div>
         </div>
       </div>
     </section>
 
     <section id="contact" class="hire-box">
-      <h2>Let's Build Something Impactful Together</h2>
-      <p>Available for freelance web development, custom educational/job portals, and source code licensing. Reach out anytime!</p>
+      <h2>Work With Azizul Hakim</h2>
+      <p>Available for custom web apps, educational/job portals, and source code licensing worldwide.</p>
       <div class="btn-row">
-        <a href="https://kwork.ru" target="_blank" rel="noopener" class="btn btn-primary">🇷🇺 Order via Kwork</a>
-        <a href="https://fiverr.com" target="_blank" rel="noopener" class="btn btn-sec">🌍 Order via Fiverr</a>
-        <a href="https://gumroad.com" target="_blank" rel="noopener" class="btn btn-sec">🛒 Buy Source Codes</a>
+        <a href="https://kwork.ru" target="_blank" rel="noopener" class="btn btn-primary">🇷🇺 Hire on Kwork</a>
+        <a href="https://fiverr.com" target="_blank" rel="noopener" class="btn btn-sec">🌍 Hire on Fiverr</a>
+        <a href="https://gumroad.com" target="_blank" rel="noopener" class="btn btn-sec">🛒 Source Code Store</a>
         <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-sec">💻 GitHub</a>
       </div>
     </section>
-
   </main>
 
   <footer>
-    © 2026 Azizul Hakim · Biotechnical Systems & Technologies (LETI) · Built & Hosted on GitHub Pages
+    © 2026 Azizul Hakim · Biotechnical Systems & Technologies (LETI University) · Official Portfolio
   </footer>
 
   <script>
-    const BASE_GH = "https://github.io";
-    const GH_PROF = "https://github.com";
-    const GUMROAD_URL = "https://gumroad.com";
+    const BASE_GH = "https://" + "mahanon2024-boop.github.io";
+    const GH_PROF = "mahanon2024-boop";
+    const GUMROAD_URL = "https://gumroad.com/dashboard";
 
     const PROJECTS = [
       {
@@ -250,7 +326,7 @@
         title: "🫀 Hakim BioLabs — OptiPulse AI",
         desc: "Contactless camera-based Optical rPPG Vital Scanner measuring Heart Rate (BPM), Respiration, HRV & Stress levels with clinical-style PDF reports and AI breathing coach.",
         tags: ["Python", "Optical rPPG", "Streamlit", "PDF Report"],
-        liveUrl: "https://streamlit.app",
+        liveUrl: "https://" + "hakim-biolabs-vital-scanner-nk3wdjzkdfznbfktnqubkf.streamlit.app/",
         codeUrl: `${GH_PROF}/Hakim-BioLabs-Vital-Scanner`,
         codeLabel: "💻 GitHub Repo"
       },
@@ -260,7 +336,7 @@
         title: "🧬 BioSignal Analyzer",
         desc: "Educational Biomedical DSP software for ECG, EEG, EMG & PPG waveform visualization, digital filtering, FFT frequency analysis, and heart rate calculation.",
         tags: ["Python", "ECG/EEG/PPG", "FFT Analysis", "DSP"],
-        liveUrl: "https://streamlit.app",
+        liveUrl: "https://" + "biosignal-analyzer-68nmjdkiuvbhdpf2txr8ak.streamlit.app/",
         codeUrl: GH_PROF,
         codeLabel: "💻 GitHub Profile"
       },
@@ -270,7 +346,7 @@
         title: "🤖 AHZ AI — Multilingual Assistant",
         desc: "Intelligent multilingual AI assistant capable of answering complex questions, assisting with research, and supporting daily workflows across multiple languages.",
         tags: ["Python", "AI / LLM", "Multilingual", "Streamlit"],
-        liveUrl: "https://streamlit.app",
+        liveUrl: "https://" + "m9e2ajqhdqcsynye8bappkh.streamlit.app/",
         codeUrl: `${GH_PROF}/AHZ-AI-`,
         codeLabel: "💻 GitHub Repo"
       },
