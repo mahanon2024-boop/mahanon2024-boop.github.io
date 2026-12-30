@@ -301,15 +301,15 @@
     const GH_PROF = "mahanon2024-boop";
     const GUMROAD_URL = "https://gumroad.com/dashboard";
 
-    const PROJECTS = [
+     const PROJECTS = [
       {
         category: "web",
         badge: "EdTech · Live Federal API · PWA",
         title: "🎓 AHZ US UniVerse PRO",
         desc: "Global US College Admissions Super-App with 6,000+ US universities, Admission Chance Calculator, 650-word Essay Studio, F-1 Visa Q&A, 6 languages & Dark/Light themes.",
         tags: ["HTML/CSS/JS", "Federal API", "Firebase", "PWA"],
-        liveUrl: `https://mahanon2024-boop.github.io/AHZ-US-UniVerse/`,
-        codeUrl:https://mahanon.gumroad.com/l/ahz-us-universe,
+        liveUrl: "https://mahanon2024-boop.github.io/AHZ-US-UniVerse/",
+        codeUrl: "https://mahanon.gumroad.com/l/ahz-us-universe",
         codeLabel: "🛒 Source Code ($15)"
       },
       {
@@ -318,18 +318,18 @@
         title: "🌍 Global Tech & Bio Remote Jobs Portal",
         desc: "Automated job tracker collecting 1,100+ daily remote jobs & internships across Software, AI, Data Science & Biomedical fields with bookmarking and 1-click CSV export.",
         tags: ["Automation", "Python", "HTML/JS", "CSV Export"],
-        liveUrl: `${BASE_GH}/global-remote-job-tracker/`,
-        codeUrl: `${GH_PROF}/global-remote-job-tracker`,
+        liveUrl: "https://mahanon2024-boop.github.io/global-remote-job-tracker/",
+        codeUrl: "https://github.com/mahanon2024-boop/global-remote-job-tracker",
         codeLabel: "💻 GitHub Repo"
       },
       {
         category: "biomed",
         badge: "HealthTech · Computer Vision · rPPG",
         title: "🫀 Hakim BioLabs — OptiPulse AI",
-        desc: "Contactless camera-based Optical rPPG Vital Scanner measuring Heart Rate (BPM), Respiration, HRV & Stress levels with clinical-style PDF reports and AI breathing coach.",
+        desc: "Contactless camera-based Optical rPPG Vital Scanner measuring Heart Rate (BPM), Respiration, HRV & Stress levels with clinical-style PDF reports and AI breathing coach. For educational use only, not a medical device.",
         tags: ["Python", "Optical rPPG", "Streamlit", "PDF Report"],
-        liveUrl: "https://" + "hakim-biolabs-vital-scanner-nk3wdjzkdfznbfktnqubkf.streamlit.app/",
-        codeUrl: `${GH_PROF}/Hakim-BioLabs-Vital-Scanner`,
+        liveUrl: "https://hakim-biolabs-vital-scanner-nk3wdjzkdfznbfktnqubkf.streamlit.app/",
+        codeUrl: "https://github.com/mahanon2024-boop/Hakim-BioLabs-Vital-Scanner",
         codeLabel: "💻 GitHub Repo"
       },
       {
@@ -338,8 +338,8 @@
         title: "🧬 BioSignal Analyzer",
         desc: "Educational Biomedical DSP software for ECG, EEG, EMG & PPG waveform visualization, digital filtering, FFT frequency analysis, and heart rate calculation.",
         tags: ["Python", "ECG/EEG/PPG", "FFT Analysis", "DSP"],
-        liveUrl: "https://" + "biosignal-analyzer-68nmjdkiuvbhdpf2txr8ak.streamlit.app/",
-        codeUrl: GH_PROF,
+        liveUrl: "https://biosignal-analyzer-68nmjdkiuvbhdpf2txr8ak.streamlit.app/",
+        codeUrl: "https://github.com/mahanon2024-boop",
         codeLabel: "💻 GitHub Profile"
       },
       {
@@ -348,8 +348,8 @@
         title: "🤖 AHZ AI — Multilingual Assistant",
         desc: "Intelligent multilingual AI assistant capable of answering complex questions, assisting with research, and supporting daily workflows across multiple languages.",
         tags: ["Python", "AI / LLM", "Multilingual", "Streamlit"],
-        liveUrl: "https://" + "m9e2ajqhdqcsynye8bappkh.streamlit.app/",
-        codeUrl: `${GH_PROF}/AHZ-AI-`,
+        liveUrl: "https://m9e2ajqhdqcsynye8bappkh.streamlit.app/",
+        codeUrl: "https://github.com/mahanon2024-boop/AHZ-AI-",
         codeLabel: "💻 GitHub Repo"
       },
       {
@@ -358,8 +358,8 @@
         title: "💬 AHZ Messenger",
         desc: "Fast, secure real-time web chat application built for instant communication with family and friends using modern web technologies.",
         tags: ["JavaScript", "Firebase", "Real-Time Chat", "Web App"],
-        liveUrl: `${BASE_GH}/AHZ-messenger/`,
-        codeUrl: `${GH_PROF}/AHZ-messenger`,
+        liveUrl: "https://mahanon2024-boop.github.io/AHZ-messenger/",
+        codeUrl: "https://github.com/mahanon2024-boop/AHZ-messenger",
         codeLabel: "💻 GitHub Repo"
       },
       {
@@ -368,12 +368,11 @@
         title: "☕ AHZ Focus Cafe",
         desc: "Interactive productivity and study focus web workspace designed to help students stay concentrated during deep study and coding sessions.",
         tags: ["JavaScript", "Productivity", "Web App", "UI/UX"],
-        liveUrl: `${BASE_GH}/AHZ-Focus-Cafe/`,
-        codeUrl: `${GH_PROF}/AHZ-Focus-Cafe`,
+        liveUrl: "https://mahanon2024-boop.github.io/AHZ-Focus-Cafe/",
+        codeUrl: "https://github.com/mahanon2024-boop/AHZ-Focus-Cafe",
         codeLabel: "💻 GitHub Repo"
       }
     ];
-
     function renderProjects(filter = "all") {
       const grid = document.getElementById("projectsGrid");
       grid.innerHTML = "";
