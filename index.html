@@ -22,7 +22,6 @@
     body { background: var(--bg); color: var(--text); line-height: 1.6; }
     .container { max-width: 1140px; margin: 0 auto; padding: 24px 20px; }
 
-    /* Top Nav */
     .topbar {
       position: sticky; top: 0; z-index: 50; background: rgba(6,10,19,0.88); backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border); padding: 14px 20px;
@@ -34,7 +33,6 @@
     .nav-links a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600; }
     .nav-links a:hover { color: #fff; }
 
-    /* Hero */
     .hero {
       padding: 64px 20px 54px; text-align: center;
       background: radial-gradient(circle at top, rgba(59,130,246,0.22), transparent 65%);
@@ -59,12 +57,10 @@
     .btn-sec { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
     .btn-sec:hover { border-color: var(--primary); }
 
-    /* Sections */
     .sec-head { margin: 46px 0 22px; }
     .sec-head h2 { font-size: 26px; font-weight: 800; }
     .sec-head p { color: var(--muted); font-size: 15px; margin-top: 4px; }
 
-    /* Filter Chips */
     .filter-bar { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 22px; }
     .f-btn {
       background: var(--surface); color: var(--muted); border: 1px solid var(--border);
@@ -72,7 +68,6 @@
     }
     .f-btn.active, .f-btn:hover { background: var(--primary); color: #fff; border-color: var(--primary); }
 
-    /* Project Cards */
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; }
     .card {
       background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 22px;
@@ -87,7 +82,6 @@
     .card-btns { display: flex; gap: 10px; }
     .card-btns a { flex: 1; justify-content: center; padding: 9px 12px; font-size: 13.5px; }
 
-    /* Education & Info Box */
     .edu-card {
       background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 24px;
       display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px;
@@ -96,7 +90,6 @@
     .edu-item p { font-size: 14.5px; color: #e2e8f0; }
     .edu-item span { font-size: 13px; color: var(--muted); display: block; margin-top: 4px; }
 
-    /* Hire Banner */
     .hire-box {
       margin: 50px 0 20px; padding: 36px 24px; border-radius: 18px; text-align: center;
       background: linear-gradient(135deg, rgba(59,130,246,0.16), rgba(139,92,246,0.16));
@@ -137,7 +130,6 @@
 
   <main class="container">
 
-    <!-- PROJECTS SECTION -->
     <section id="projects">
       <div class="sec-head">
         <h2>🚀 Featured Live Software & Web Applications</h2>
@@ -153,7 +145,6 @@
       <div id="projectsGrid" class="grid"></div>
     </section>
 
-    <!-- EDUCATION & BACKGROUND -->
     <section id="education">
       <div class="sec-head">
         <h2>🎓 Academic Background & Expertise</h2>
@@ -179,7 +170,6 @@
       </div>
     </section>
 
-    <!-- FREELANCE SERVICES -->
     <section id="services">
       <div class="sec-head">
         <h2>💼 Freelance & Custom Development Services</h2>
@@ -211,7 +201,6 @@
       </div>
     </section>
 
-    <!-- CONTACT / HIRE -->
     <section id="contact" class="hire-box">
       <h2>Let's Build Something Impactful Together</h2>
       <p>Available for freelance web development, custom educational/job portals, and source code licensing. Reach out anytime!</p>
@@ -229,8 +218,11 @@
     © 2026 Azizul Hakim · Biotechnical Systems & Technologies (LETI) · Built & Hosted on GitHub Pages
   </footer>
 
-  <!-- EASY PROJECT MANAGER: ভবিষ্যতে নতুন প্রজেক্ট যোগ করতে শুধু নিচের লিস্টে একটি ব্লক যোগ করবেন -->
   <script>
+    const BASE_GH = "https://github.io";
+    const GH_PROF = "https://github.com";
+    const GUMROAD_URL = "https://gumroad.com";
+
     const PROJECTS = [
       {
         category: "web",
@@ -238,8 +230,8 @@
         title: "🎓 AHZ US UniVerse PRO",
         desc: "Global US College Admissions Super-App with 6,000+ US universities, Admission Chance Calculator, 650-word Essay Studio, F-1 Visa Q&A, 6 languages & Dark/Light themes.",
         tags: ["HTML/CSS/JS", "Federal API", "Firebase", "PWA"],
-        liveUrl: "https://github.io",
-        codeUrl: "https://gumroad.com",
+        liveUrl: `${BASE_GH}/AHZ-US-UniVerse/`,
+        codeUrl: GUMROAD_URL,
         codeLabel: "🛒 Source Code ($15)"
       },
       {
@@ -248,8 +240,8 @@
         title: "🌍 Global Tech & Bio Remote Jobs Portal",
         desc: "Automated job tracker collecting 1,100+ daily remote jobs & internships across Software, AI, Data Science & Biomedical fields with bookmarking and 1-click CSV export.",
         tags: ["Automation", "Python", "HTML/JS", "CSV Export"],
-        liveUrl: "https://github.io",
-        codeUrl: "https://github.com",
+        liveUrl: `${BASE_GH}/global-remote-job-tracker/`,
+        codeUrl: `${GH_PROF}/global-remote-job-tracker`,
         codeLabel: "💻 GitHub Repo"
       },
       {
@@ -259,7 +251,7 @@
         desc: "Contactless camera-based Optical rPPG Vital Scanner measuring Heart Rate (BPM), Respiration, HRV & Stress levels with clinical-style PDF reports and AI breathing coach.",
         tags: ["Python", "Optical rPPG", "Streamlit", "PDF Report"],
         liveUrl: "https://streamlit.app",
-        codeUrl: "https://github.com",
+        codeUrl: `${GH_PROF}/Hakim-BioLabs-Vital-Scanner`,
         codeLabel: "💻 GitHub Repo"
       },
       {
@@ -269,7 +261,7 @@
         desc: "Educational Biomedical DSP software for ECG, EEG, EMG & PPG waveform visualization, digital filtering, FFT frequency analysis, and heart rate calculation.",
         tags: ["Python", "ECG/EEG/PPG", "FFT Analysis", "DSP"],
         liveUrl: "https://streamlit.app",
-        codeUrl: "https://github.com",
+        codeUrl: GH_PROF,
         codeLabel: "💻 GitHub Profile"
       },
       {
@@ -279,7 +271,7 @@
         desc: "Intelligent multilingual AI assistant capable of answering complex questions, assisting with research, and supporting daily workflows across multiple languages.",
         tags: ["Python", "AI / LLM", "Multilingual", "Streamlit"],
         liveUrl: "https://streamlit.app",
-        codeUrl: "https://github.com",
+        codeUrl: `${GH_PROF}/AHZ-AI-`,
         codeLabel: "💻 GitHub Repo"
       },
       {
@@ -288,8 +280,8 @@
         title: "💬 AHZ Messenger",
         desc: "Fast, secure real-time web chat application built for instant communication with family and friends using modern web technologies.",
         tags: ["JavaScript", "Firebase", "Real-Time Chat", "Web App"],
-        liveUrl: "https://github.io",
-        codeUrl: "https://github.com",
+        liveUrl: `${BASE_GH}/AHZ-messenger/`,
+        codeUrl: `${GH_PROF}/AHZ-messenger`,
         codeLabel: "💻 GitHub Repo"
       },
       {
@@ -298,8 +290,8 @@
         title: "☕ AHZ Focus Cafe",
         desc: "Interactive productivity and study focus web workspace designed to help students stay concentrated during deep study and coding sessions.",
         tags: ["JavaScript", "Productivity", "Web App", "UI/UX"],
-        liveUrl: "https://github.io",
-        codeUrl: "https://github.com",
+        liveUrl: `${BASE_GH}/AHZ-Focus-Cafe/`,
+        codeUrl: `${GH_PROF}/AHZ-Focus-Cafe`,
         codeLabel: "💻 GitHub Repo"
       }
     ];
